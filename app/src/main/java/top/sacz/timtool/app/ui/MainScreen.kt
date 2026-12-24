@@ -61,7 +61,6 @@ private const val AUTHOR_HOME_URL = "https://github.com/suzhelan"
 private const val APP_HOME_URL = "https://suzhelan.top"
 private const val TELEGRAM_URL = "https://t.me/timtool"
 private const val REPO_URL = "https://github.com/suzhelan/TimTool"
-private const val HELP_URL = "https://deeply-raptor-37d.notion.site/Root-2c0ef1ecbe4a80939e39c3e53cd20525"
 
 @Preview
 @Composable
@@ -188,10 +187,6 @@ private fun LinkCard() {
             ArrowPreference(
                 title = "更新日志",
                 onClick = { UpdateLogDialog().show() }
-            )
-            ArrowPreference(
-                title = "使用教程",
-                onClick = { uriHandler.openUri(HELP_URL) }
             )
         }
     }
